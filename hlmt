@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Veilfed Notification</title>
+  <style>
+    body {
+      background-color: #0e0e0e;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .veilfed-message {
+      padding: 20px 40px;
+      border: 2px solid #ff0000;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+      box-shadow: 0 0 20px #ff0000;
+      font-size: 1.5em;
+      text-align: center;
+      animation: veilShift 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes veilShift {
+      from {
+        border-color: #ff0000;
+        box-shadow: 0 0 20px #ff0000;
+        color: #ff5555;
+      }
+      to {
+        border-color: #00ff00;
+        box-shadow: 0 0 20px #00ff00;
+        color: #55ff55;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="veilfed-message">
+    Your email have been <strong>Veilfed!</strong>
+  </div>
+</body>
+</html>
